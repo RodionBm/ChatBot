@@ -1,0 +1,11 @@
+# Bot runtime (main.py / Bot.py)
+pandas==3.1.1
+numpy==2.5.4
+requests==2.34.2
+# Must match the version pipe.pkl was saved with; retrain the notebook if you change it
+scikit-learn==1.9.1
+scipy==1.18.1
+
+# Notebook only (skin_con.ipynb)
+matplotlib
+seaborn
